@@ -6,3 +6,4 @@ node_modules.incomplete/
 .vercel/
 *.log
 package-lock.incomplete.json
+.netlify/
